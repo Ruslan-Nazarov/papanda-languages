@@ -1,0 +1,36 @@
+name = "papanda-gemini-proxy"
+main = "src/worker.ts"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+# Provider + model can be changed here without touching the app.
+# DEFAULT_PROVIDER selects which upstream is used when the app doesn't ask for a
+# specific one: "gigachat" | "gemini" | "cerebras" | "groq". Only the matching
+# secret needs to be set for whichever provider(s) you actually use.
+[vars]
+DEFAULT_PROVIDER = "gemini"
+GIGACHAT_MODEL = "GigaChat-3-Ultra"
+GIGACHAT_SCOPE = "GIGACHAT_API_PERS"
+GIGACHAT_OAUTH_URL = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
+GIGACHAT_API_URL = "https://api.giga.chat/v1/chat/completions"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+CEREBRAS_MODEL = "gpt-oss-120b"
+GROQ_MODEL = "openai/gpt-oss-120b"
+PER_INSTALL_HOURLY = "200"
+PER_INSTALL_DAILY = "300"
+GLOBAL_DAILY = "1500"
+
+# Transactional quotas; migration is applied by wrangler deploy.
+[[durable_objects.bindings]]
+name = "QUOTA"
+class_name = "QuotaLimiter"
+
+[[migrations]]
+tag = "v1-quota"
+new_sqlite_classes = ["QuotaLimiter"]
+
+# API keys are secrets, not vars — set only the ones you use:
+#   npx wrangler secret put GIGACHAT_AUTH_KEY
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put CEREBRAS_API_KEY
+#   npx wrangler secret put GROQ_API_KEY

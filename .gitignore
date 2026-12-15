@@ -1,0 +1,78 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# Local validation output
+.tmp-export/
+*.log
+.npm-audit-cache/
+dependency-audit*.json
+dependency-fix.log
+dependency-speech.log
+smoke-audit.log
+smoke-workshop.log
+study-live.log
+.wrangler/
+dist-audit/
+dist-book/
+check-book.log
+export-book.log
+smoke-book.log
+export-audit.log
+check-audit.log
+check-build*.log
+
+# generated native folders
+/ios
+/android
+/credentials.json
+/credentials/
+
+# Local EAS responses may contain temporary signed log URLs.
+eas-*-local.json
+eas-*.log
+
+# Local dictionary audit outputs and working copies.
+/scripts/backups/
+/scripts/freq-data/
+/scripts/ai-audit-cache.json
+/scripts/ai-audit-diff.json
+/scripts/word-audit-deterministic.json
+/scripts/word-frequency-report.json
+dist-public/

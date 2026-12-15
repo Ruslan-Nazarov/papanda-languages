@@ -1,0 +1,200 @@
+{
+  "a": [
+    "attribute",
+    "modifier",
+    "Какой признак?",
+    "kk.adj.attribute"
+  ],
+  "s": [
+    "subject",
+    "subject",
+    "Кто или что в этой части?",
+    "kk.syntax.subject"
+  ],
+  "o": [
+    "direct_object",
+    "object",
+    "Кого или что?",
+    "kk.syntax.object"
+  ],
+  "i": [
+    "dative_argument",
+    "object",
+    "Кому или по отношению к кому?",
+    "kk.syntax.valency"
+  ],
+  "g": [
+    "goal",
+    "circumstance",
+    "Куда или к кому?",
+    "kk.noun.dat"
+  ],
+  "l": [
+    "location",
+    "circumstance",
+    "Где?",
+    "kk.noun.loc"
+  ],
+  "src": [
+    "source",
+    "circumstance",
+    "Откуда?",
+    "kk.noun.abl"
+  ],
+  "path": [
+    "path",
+    "circumstance",
+    "Каким путём?",
+    "kk.noun.abl"
+  ],
+  "t": [
+    "time",
+    "circumstance",
+    "Когда или как долго?",
+    "kk.syntax.adverbial"
+  ],
+  "m": [
+    "manner",
+    "circumstance",
+    "Как?",
+    "kk.adv.modifier"
+  ],
+  "medium": [
+    "language_or_medium",
+    "circumstance",
+    "На каком языке?",
+    "kk.deriv.adverb"
+  ],
+  "com": [
+    "comitative",
+    "circumstance",
+    "С кем?",
+    "kk.noun.ins"
+  ],
+  "deg": [
+    "degree",
+    "modifier",
+    "В какой степени?",
+    "kk.syntax.adverbDegree"
+  ],
+  "det": [
+    "determiner",
+    "modifier",
+    "Какой именно или сколько из множества?",
+    "kk.pron.deictic"
+  ],
+  "nmod": [
+    "nominal_modifier",
+    "modifier",
+    "От какого ориентира?",
+    "kk.noun.relational"
+  ],
+  "aux": [
+    "auxiliary",
+    null,
+    null,
+    "kk.syntax.predicateGroup"
+  ],
+  "cop": [
+    "copula",
+    null,
+    null,
+    "kk.verb.nominal"
+  ],
+  "lex": [
+    "lexical_component",
+    null,
+    null,
+    "kk.syntax.predicateGroup"
+  ],
+  "motion": [
+    "manner_of_motion",
+    null,
+    null,
+    "kk.verb.direction"
+  ],
+  "cc": [
+    "connective",
+    null,
+    null,
+    "kk.syntax.coordination"
+  ],
+  "mark": [
+    "subordination_marker",
+    null,
+    null,
+    "kk.syntax.subordination"
+  ],
+  "q": [
+    "polar_question_marker",
+    null,
+    null,
+    "kk.syntax.question"
+  ],
+  "and": [
+    "coordinate_additive",
+    "coordination",
+    "Какое параллельное событие?",
+    "kk.syntax.coordination"
+  ],
+  "but": [
+    "coordinate_contrast",
+    "coordination",
+    "Что противопоставлено?",
+    "kk.syntax.coordination"
+  ],
+  "result": [
+    "coordinate_result",
+    "coordination",
+    "Что последовало?",
+    "kk.syntax.cause"
+  ],
+  "cause": [
+    "cause",
+    "clause",
+    "Почему?",
+    "kk.syntax.cause"
+  ],
+  "if": [
+    "condition",
+    "clause",
+    "При каком условии?",
+    "kk.syntax.conditionalClause"
+  ],
+  "rel": [
+    "relative",
+    "modifier",
+    "Который именно?",
+    "kk.syntax.relative"
+  ],
+  "time": [
+    "temporal_clause",
+    "clause",
+    "Когда произошло основное событие?",
+    "kk.syntax.temporal"
+  ],
+  "conc": [
+    "concession",
+    "clause",
+    "Несмотря на какое обстоятельство?",
+    "kk.syntax.concessive"
+  ],
+  "sim": [
+    "simultaneous_or_resulting_state",
+    "clause",
+    "В каком состоянии или при каком действии?",
+    "kk.verb.converb"
+  ],
+  "seq": [
+    "preceding_converb",
+    "clause",
+    "Что сделали перед этим?",
+    "kk.syntax.sharedSubject"
+  ],
+  "quote": [
+    "reported_content",
+    "clause",
+    "Что именно сказано?",
+    "kk.syntax.report"
+  ]
+}

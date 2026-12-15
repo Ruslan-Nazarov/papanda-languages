@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — papanda</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 2rem 1.2rem 4rem;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #16171a; }
+    a { color: #7db3ff; }
+  }
+  h1 { font-size: 1.6rem; margin-top: 2.4rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  hr { border: none; border-top: 1px solid #ccc4; margin: 3rem 0; }
+  .updated { color: #8a8a8a; font-style: italic; }
+  code { background: #8881; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Политика конфиденциальности — papanda</h1>
+<p><em>Последнее обновление: 21 октября 2026 г.</em></p>
+<p>Papanda (com.papanda.app) — приложение для изучения языков. Контакт разработчика: <strong>CONTACT_EMAIL_TO_BE_SET</strong>.</p>
+<h2>Данные на устройстве</h2>
+<p>Приложение не запрашивает имя, email, телефон или геолокацию для обучения.
+Словарь, переводы, ассоциации, результаты тренировок и настройки сохраняются локально.
+В приложении нет встроенной рекламной или поведенческой аналитики.</p>
+<p>При импорте сохраняется одна локальная точка восстановления — состояние перед
+последним импортом. Следующий импорт заменяет эту точку. Она, как и текущий
+прогресс, может быть потеряна при удалении приложения. Файлы экспорта сохраняются
+в выбранном вами месте; их доступность и резервирование зависят от выбранного
+хранилища. Приложение не синхронизирует весь прогресс с нашим сервером.</p>
+<h2>AI и передача текстов</h2>
+<p>Собственные тексты для чтения, позиция чтения, готовые разборы и результаты
+самостоятельного выбора членов предложения хранятся на устройстве и включаются
+в экспорт прогресса. Сохранение текста само по себе не отправляет его ИИ.
+Кнопки разбора, уточнения маркеров, развития и сравнения языков отправляют выбранное
+предложение, его разметку и при необходимости указанную вами деталь. Остальная
+часть сохранённого текста в эти запросы не включается.</p>
+<p>Если AI подключён, запросы проходят через Cloudflare Worker в <strong>Google Gemini,
+Cerebras или Groq</strong>, в зависимости от серверной настройки. При ошибке основного
+провайдера тот же запрос может быть направлен резервному провайдеру.</p>
+<p>Передаются язык, учебные слова и их переводы, предложения, разметка и инструкции
+для генерации или объяснения. Проверка слов и подготовка предложений могут
+запускаться в фоне при использовании приложения. Поэтому часть словаря может
+передаваться без отдельного нажатия на AI-кнопку. Весь файл прогресса
+в эти запросы не включается. Не вводите в учебные тексты сведения,
+которые не хотите передавать AI-провайдерам.</p>
+<p>Прокси получает случайный идентификатор установки для ограничения запросов;
+он не является авторизацией. В Durable Object сохраняются счётчики по этому
+идентификатору. Код прокси не сохраняет содержимое запросов в собственной базе.
+Cloudflare и AI-провайдеры обрабатывают технические данные соединений по своим
+правилам. Сроки хранения и использование AI-текстов зависят от провайдера,
+тарифа и серверной конфигурации; единое обещание об отсутствии хранения или
+обучения моделей на этих текстах не даётся.</p>
+<p>Правила провайдеров: <a href="https://ai.google.dev/gemini-api/terms">Gemini API</a>,
+<a href="https://www.cerebras.ai/privacy-policy">Cerebras</a>,
+<a href="https://groq.com/privacy-policy">Groq</a>,
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
+<p>Отмена генерации прекращает ожидание и следующие попытки в приложении. Она
+не отзывает текст, уже переданный провайдеру, и не гарантирует отмену его обработки.
+Встроенные предложения и словарь доступны без AI.</p>
+<h2>Озвучивание</h2>
+<p>По нажатию «Слушать» или «Медленно» текст передаётся системному синтезатору речи
+устройства или браузера. Papanda не отправляет его через свой AI-прокси для
+озвучивания. Наличие голосов и работа без сети зависят от системы и выбранного
+голоса; некоторые системные движки могут использовать сетевые сервисы.</p>
+<h2>Учебный контент и возрастные ограничения</h2>
+<p>AI-разборы могут содержать ошибки. Для AI-сервисов действуют также возрастные
+и региональные ограничения выбранных провайдеров, указанные в их условиях.</p>
+<h2>Изменения и контакт</h2>
+<p>Дата обновления указывается в начале политики. Вопросы о данных:
+<strong>CONTACT_EMAIL_TO_BE_SET</strong>.</p>
+<h1>Privacy Policy — papanda</h1>
+<p><em>Last updated: 21 October 2026</em></p>
+<p>Papanda (com.papanda.app) is a language-learning app. Developer contact: <strong>CONTACT_EMAIL_TO_BE_SET</strong>.</p>
+<h2>Local data</h2>
+<p>The app does not request a name, email address, phone number or location for
+learning. Vocabulary, translations, associations, study results and settings
+are stored locally. The app has no embedded advertising or behavioural analytics.</p>
+<p>An import saves one local recovery point containing the state before that import.
+The next import replaces this point. Uninstalling the app may remove both current
+progress and the recovery point. Exported files are stored wherever you choose;
+availability and backup depend on that storage provider. The app does not sync
+the entire progress file to our server.</p>
+<h2>AI requests</h2>
+<p>Personal reading texts, reading position, saved annotations and sentence-analysis
+results are stored locally and included in progress exports. Saving a text alone
+does not send it to AI. Analysis, marker, development and comparison buttons send
+the selected sentence, its annotation and any requested detail. The rest of the
+saved reading text is not included in these requests.</p>
+<p>When configured, AI requests go through a Cloudflare Worker to <strong>Google Gemini,
+Cerebras or Groq</strong>. Server settings select the provider; a failed request may
+be forwarded to a fallback provider.</p>
+<p>Requests include the language, practice words and translations, sentences,
+annotations and instructions for generation or explanation. Word checks and
+sentence preparation may run in the background while you use the app, without
+a separate AI button press. The full progress file is not included.
+Do not put information you do not want to share with AI providers
+in your practice texts.</p>
+<p>The proxy receives a random installation identifier for request quotas, not
+authentication. A Durable Object stores counters associated with that identifier.
+The proxy code does not store prompt content in its own database. Cloudflare and
+AI providers process connection metadata according to their policies. Retention
+and use of AI content depend on the provider, plan and server configuration;
+there is no blanket promise that content is never retained or used for training.</p>
+<p>Provider information: <a href="https://ai.google.dev/gemini-api/terms">Gemini API</a>,
+<a href="https://www.cerebras.ai/privacy-policy">Cerebras</a>,
+<a href="https://groq.com/privacy-policy">Groq</a>,
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
+<p>Cancelling stops client waiting and subsequent attempts. It does not recall
+content already sent or guarantee that provider processing is cancelled.
+Bundled vocabulary and sentences work without AI.</p>
+<h2>Speech</h2>
+<p>Listen and Slow send the selected text to the device or browser speech engine.
+Papanda does not send it through its AI proxy for speech. Voices and offline
+availability depend on the system; some speech engines may use network services.</p>
+<h2>Learning content and age restrictions</h2>
+<p>AI explanations may be incorrect. AI services are also subject to the selected provider's age and
+regional restrictions in its terms.</p>
+<h2>Changes and contact</h2>
+<p>The update date appears above. Data questions: <strong>CONTACT_EMAIL_TO_BE_SET</strong>.</p>
+
+</body>
+</html>

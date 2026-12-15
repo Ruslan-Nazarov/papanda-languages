@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "offline_it_1",
+    "language": "Italiano",
+    "sentence": "La giovane dottoressa visita i pazienti in ospedale.",
+    "literalTranslation": "Молодой врач осматривает пациентов в больнице.",
+    "source": "seed",
+    "learningGoal": "Найдите основу предложения, затем определите дополнение и обстоятельство места.",
+    "words": [
+      { "text": "La", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["La"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "la" },
+      { "text": "giovane", "translation": "молодой", "role": "Attribute_Subject", "label": "Adjective", "parts": ["giovan", "e"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "giovane" },
+      { "text": "dottoressa", "translation": "врач", "role": "Subject", "label": "Noun", "parts": ["dottoress", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "dottoressa" },
+      { "text": "visita", "translation": "осматривает", "role": "Predicate", "label": "Verb (Presente)", "parts": ["visit", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "visitare" },
+      { "text": "i", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["i"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "il" },
+      { "text": "pazienti", "translation": "пациентов", "role": "Object", "label": "Noun (Plural)", "parts": ["pazient", "i"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "paziente" },
+      { "text": "in", "translation": "в", "role": "Preposition", "label": "Preposition", "parts": ["in"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "in" },
+      { "text": "ospedale", "translation": "больнице", "role": "Circumstance", "label": "Noun", "parts": ["ospedale"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "ospedale" }
+    ]
+  },
+  {
+    "id": "offline_it_2",
+    "language": "Italiano",
+    "sentence": "Domani mattina partiremo presto per la montagna.",
+    "literalTranslation": "Завтра утром мы рано отправимся в горы.",
+    "source": "seed",
+    "learningGoal": "Найдите сказуемое и определите обстоятельства времени и направления.",
+    "words": [
+      { "text": "Domani", "translation": "завтра", "role": "Circumstance", "label": "Adverb", "parts": ["Domani"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "domani" },
+      { "text": "mattina", "translation": "утром", "role": "Circumstance", "label": "Noun", "parts": ["mattin", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "mattina" },
+      { "text": "partiremo", "translation": "отправимся", "role": "Predicate", "label": "Verb (Futuro semplice)", "parts": ["part", "iremo"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "partire" },
+      { "text": "presto", "translation": "рано", "role": "Circumstance", "label": "Adverb", "parts": ["presto"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "presto" },
+      { "text": "per", "translation": "в", "role": "Preposition", "label": "Preposition", "parts": ["per"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "per" },
+      { "text": "la", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["la"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "la" },
+      { "text": "montagna", "translation": "горы", "role": "Circumstance", "label": "Noun", "parts": ["montagn", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "montagna" }
+    ]
+  },
+  {
+    "id": "offline_it_3",
+    "language": "Italiano",
+    "sentence": "I ragazzi stanno preparando una torta dolce.",
+    "literalTranslation": "Ребята готовят сладкий пирог.",
+    "source": "seed",
+    "learningGoal": "Найдите составное сказуемое, подлежащее и дополнение с его определением.",
+    "words": [
+      { "text": "I", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["I"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "il" },
+      { "text": "ragazzi", "translation": "ребята", "role": "Subject", "label": "Noun (Plural)", "parts": ["ragazz", "i"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "ragazzo" },
+      { "text": "stanno", "translation": "находятся в процессе", "role": "Predicate", "label": "Verb (Presente)", "parts": ["stanno"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "stare", "predicateExplanation": "Вместе — «готовят сейчас». Stare + герундий выражает действие, происходящее прямо сейчас." },
+      { "text": "preparando", "translation": "приготовления", "role": "Predicate", "label": "Gerund", "parts": ["prepar", "ando"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "preparare" },
+      { "text": "una", "translation": "неопред.", "role": "Article", "label": "Article", "parts": ["una"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "una" },
+      { "text": "torta", "translation": "пирог", "role": "Object", "label": "Noun", "parts": ["tort", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "torta" },
+      { "text": "dolce", "translation": "сладкий", "role": "Attribute_Object", "label": "Adjective", "parts": ["dolc", "e"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "dolce" }
+    ]
+  },
+  {
+    "id": "offline_it_4",
+    "language": "Italiano",
+    "sentence": "Mio fratello ha comprato due biglietti ieri.",
+    "literalTranslation": "Мой брат купил два билета вчера.",
+    "source": "seed",
+    "learningGoal": "Найдите составное сказуемое в прошедшем времени, подлежащее и дополнение.",
+    "words": [
+      { "text": "Mio", "translation": "мой", "role": "Attribute_Subject", "label": "Adjective", "parts": ["Mi", "o"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "mio" },
+      { "text": "fratello", "translation": "брат", "role": "Subject", "label": "Noun", "parts": ["fratell", "o"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "fratello" },
+      { "text": "ha", "translation": "вспом. гл.", "role": "Predicate", "label": "Verb (Presente)", "parts": ["ha"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "avere", "predicateExplanation": "Вместе — «купил». Comprato называет действие, а вспомогательный глагол ha образует прошедшее время (passato prossimo)." },
+      { "text": "comprato", "translation": "купил", "role": "Predicate", "label": "Participle", "parts": ["compr", "ato"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "comprare" },
+      { "text": "due", "translation": "два", "role": "Attribute_Object", "label": "Numeral", "parts": ["due"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "due" },
+      { "text": "biglietti", "translation": "билета", "role": "Object", "label": "Noun (Plural)", "parts": ["bigliett", "i"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "biglietto" },
+      { "text": "ieri", "translation": "вчера", "role": "Circumstance", "label": "Adverb", "parts": ["ieri"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "ieri" }
+    ]
+  },
+  {
+    "id": "offline_it_5",
+    "language": "Italiano",
+    "sentence": "Quando il treno è arrivato, siamo scesi subito.",
+    "literalTranslation": "Когда поезд прибыл, мы сразу вышли.",
+    "source": "seed",
+    "learningGoal": "Найдите грамматические основы и смысловую связь между ними.",
+    "words": [
+      { "text": "Quando", "translation": "когда", "role": "Conjunction", "label": "Conjunction", "parts": ["Quando"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "quando" },
+      { "text": "il", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["il"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "il" },
+      { "text": "treno", "translation": "поезд", "role": "Subject", "label": "Noun", "parts": ["tren", "o"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "treno" },
+      { "text": "è", "translation": "вспом. гл.", "role": "Predicate", "label": "Verb (Presente)", "parts": ["è"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "essere" },
+      { "text": "arrivato", "translation": "прибыл", "role": "Predicate", "label": "Participle", "parts": ["arriv", "ato"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "arrivare" },
+      { "text": "siamo", "translation": "вспом. гл.", "role": "Predicate", "label": "Verb (Presente)", "parts": ["siamo"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "essere" },
+      { "text": "scesi", "translation": "вышли", "role": "Predicate", "label": "Participle", "parts": ["sces", "i"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "scendere" },
+      { "text": "subito", "translation": "сразу", "role": "Circumstance", "label": "Adverb", "parts": ["subito"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "subito" }
+    ]
+  },
+  {
+    "id": "offline_it_6",
+    "language": "Italiano",
+    "sentence": "Elena apre la finestra perché la stanza è calda.",
+    "literalTranslation": "Елена открывает окно, потому что комната тёплая.",
+    "source": "seed",
+    "learningGoal": "Найдите грамматические основы и смысловую связь между ними.",
+    "words": [
+      { "text": "Elena", "translation": "Елена", "role": "Subject", "label": "Noun", "parts": ["Elena"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "Elena" },
+      { "text": "apre", "translation": "открывает", "role": "Predicate", "label": "Verb (Presente)", "parts": ["apr", "e"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "aprire" },
+      { "text": "la", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["la"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "la" },
+      { "text": "finestra", "translation": "окно", "role": "Object", "label": "Noun", "parts": ["finestr", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "finestra" },
+      { "text": "perché", "translation": "потому что", "role": "Conjunction", "label": "Conjunction", "parts": ["perché"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "perché" },
+      { "text": "la", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["la"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "la" },
+      { "text": "stanza", "translation": "комната", "role": "Subject", "label": "Noun", "parts": ["stanz", "a"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "stanza" },
+      { "text": "è", "translation": "есть", "role": "Predicate", "label": "Verb (Presente)", "parts": ["è"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "essere" },
+      { "text": "calda", "translation": "тёплая", "role": "Predicate", "label": "Adjective", "parts": ["cald", "a"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "caldo" }
+    ]
+  },
+  {
+    "id": "offline_it_7",
+    "language": "Italiano",
+    "sentence": "Luca suona la chitarra mentre gli amici cantano.",
+    "literalTranslation": "Лука играет на гитаре, пока друзья поют.",
+    "source": "seed",
+    "learningGoal": "Найдите грамматические основы и смысловую связь между ними.",
+    "words": [
+      { "text": "Luca", "translation": "Лука", "role": "Subject", "label": "Noun", "parts": ["Luca"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "Luca" },
+      { "text": "suona", "translation": "играет", "role": "Predicate", "label": "Verb (Presente)", "parts": ["suon", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "suonare" },
+      { "text": "la", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["la"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "la" },
+      { "text": "chitarra", "translation": "гитару", "role": "Object", "label": "Noun", "parts": ["chitarr", "a"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "chitarra" },
+      { "text": "mentre", "translation": "пока", "role": "Conjunction", "label": "Conjunction", "parts": ["mentre"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "mentre" },
+      { "text": "gli", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["gli"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "il" },
+      { "text": "amici", "translation": "друзья", "role": "Subject", "label": "Noun (Plural)", "parts": ["amic", "i"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "amico" },
+      { "text": "cantano", "translation": "поют", "role": "Predicate", "label": "Verb (Presente)", "parts": ["cant", "ano"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "cantare" }
+    ]
+  },
+  {
+    "id": "offline_it_8",
+    "language": "Italiano",
+    "sentence": "Se finisci presto il lavoro, visitiamo il museo.",
+    "literalTranslation": "Если ты рано закончишь работу, мы посетим музей.",
+    "source": "seed",
+    "learningGoal": "Найдите грамматические основы и смысловую связь между ними.",
+    "words": [
+      { "text": "Se", "translation": "если", "role": "Conjunction", "label": "Conjunction", "parts": ["Se"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "se" },
+      { "text": "finisci", "translation": "закончишь", "role": "Predicate", "label": "Verb (Presente)", "parts": ["fin", "isci"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "finire" },
+      { "text": "presto", "translation": "рано", "role": "Circumstance", "label": "Adverb", "parts": ["presto"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "presto" },
+      { "text": "il", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["il"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "il" },
+      { "text": "lavoro", "translation": "работу", "role": "Object", "label": "Noun", "parts": ["lavor", "o"], "is_in_my_dict": false, "clauseIndex": 1, "dictionary_form": "lavoro" },
+      { "text": "visitiamo", "translation": "посетим", "role": "Predicate", "label": "Verb (Presente)", "parts": ["visit", "iamo"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "visitare" },
+      { "text": "il", "translation": "опред.", "role": "Article", "label": "Article", "parts": ["il"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "il" },
+      { "text": "museo", "translation": "музей", "role": "Object", "label": "Noun", "parts": ["muse", "o"], "is_in_my_dict": false, "clauseIndex": 0, "dictionary_form": "museo" }
+    ]
+  },
+  {
+    "id": "offline_es_1",
+    "language": "Español",
+    "sentence": "Ana lee.",
+    "literalTranslation": "Ана читает.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Ana",
+        "translation": "Ана",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Ana"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Ana"
+      },
+      {
+        "text": "lee.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lee."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "leer"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_2",
+    "language": "Español",
+    "sentence": "Ana lee un libro.",
+    "literalTranslation": "Ана читает книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Ana",
+        "translation": "Ана",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Ana"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Ana"
+      },
+      {
+        "text": "lee",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lee"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "leer"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "libro.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "libro."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "libro"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_3",
+    "language": "Español",
+    "sentence": "Ana lee un libro nuevo.",
+    "literalTranslation": "Ана читает новую книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Ana",
+        "translation": "Ана",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Ana"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Ana"
+      },
+      {
+        "text": "lee",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lee"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "leer"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "libro",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "libro"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "libro"
+      },
+      {
+        "text": "nuevo.",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "nuevo."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "nuevo"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_4",
+    "language": "Español",
+    "sentence": "Ana lee un libro nuevo aquí.",
+    "literalTranslation": "Ана читает новую книгу здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Ana",
+        "translation": "Ана",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Ana"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Ana"
+      },
+      {
+        "text": "lee",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lee"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "leer"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "libro",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "libro"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "libro"
+      },
+      {
+        "text": "nuevo",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "nuevo"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "nuevo"
+      },
+      {
+        "text": "aquí.",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "aquí."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "aquí"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_5",
+    "language": "Español",
+    "sentence": "Luis duerme.",
+    "literalTranslation": "Луис спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Luis",
+        "translation": "Луис",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Luis"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Luis"
+      },
+      {
+        "text": "duerme.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "duerme."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_6",
+    "language": "Español",
+    "sentence": "El niño duerme.",
+    "literalTranslation": "Мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "El",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "El"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "El"
+      },
+      {
+        "text": "niño",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "niño"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "niño"
+      },
+      {
+        "text": "duerme.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "duerme."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_7",
+    "language": "Español",
+    "sentence": "El niño pequeño duerme.",
+    "literalTranslation": "Маленький мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "El",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "El"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "El"
+      },
+      {
+        "text": "niño",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "niño"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "niño"
+      },
+      {
+        "text": "pequeño",
+        "translation": "маленький",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "pequeño"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "pequeño"
+      },
+      {
+        "text": "duerme.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "duerme."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_es_8",
+    "language": "Español",
+    "sentence": "El niño pequeño duerme aquí.",
+    "literalTranslation": "Маленький мальчик спит здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "El",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "El"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "El"
+      },
+      {
+        "text": "niño",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "niño"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "niño"
+      },
+      {
+        "text": "pequeño",
+        "translation": "маленький",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "pequeño"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "pequeño"
+      },
+      {
+        "text": "duerme",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "duerme"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      },
+      {
+        "text": "aquí.",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "aquí."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "aquí"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_1",
+    "language": "Deutsch",
+    "sentence": "Anna liest.",
+    "literalTranslation": "Анна читает.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Anna",
+        "translation": "Анна",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Anna"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Anna"
+      },
+      {
+        "text": "liest.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "liest."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lesen"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_2",
+    "language": "Deutsch",
+    "sentence": "Anna liest ein Buch.",
+    "literalTranslation": "Анна читает книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Anna",
+        "translation": "Анна",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Anna"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Anna"
+      },
+      {
+        "text": "liest",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "liest"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lesen"
+      },
+      {
+        "text": "ein",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "ein"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "ein"
+      },
+      {
+        "text": "Buch.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "Buch."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Buch"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_3",
+    "language": "Deutsch",
+    "sentence": "Anna liest ein neues Buch.",
+    "literalTranslation": "Анна читает новую книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Anna",
+        "translation": "Анна",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Anna"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Anna"
+      },
+      {
+        "text": "liest",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "liest"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lesen"
+      },
+      {
+        "text": "ein",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "ein"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "ein"
+      },
+      {
+        "text": "neues",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "neues"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "neu"
+      },
+      {
+        "text": "Buch.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "Buch."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Buch"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_4",
+    "language": "Deutsch",
+    "sentence": "Anna liest hier ein neues Buch.",
+    "literalTranslation": "Анна читает здесь новую книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Anna",
+        "translation": "Анна",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Anna"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Anna"
+      },
+      {
+        "text": "liest",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "liest"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lesen"
+      },
+      {
+        "text": "hier",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "hier"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "hier"
+      },
+      {
+        "text": "ein",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "ein"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "ein"
+      },
+      {
+        "text": "neues",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "neues"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "neu"
+      },
+      {
+        "text": "Buch.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "Buch."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Buch"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_5",
+    "language": "Deutsch",
+    "sentence": "Paul schläft.",
+    "literalTranslation": "Пауль спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Paul",
+        "translation": "Пауль",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Paul"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Paul"
+      },
+      {
+        "text": "schläft.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "schläft."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "schlafen"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_6",
+    "language": "Deutsch",
+    "sentence": "Der Junge schläft.",
+    "literalTranslation": "Мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Der",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Der"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Der"
+      },
+      {
+        "text": "Junge",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Junge"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Junge"
+      },
+      {
+        "text": "schläft.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "schläft."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "schlafen"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_7",
+    "language": "Deutsch",
+    "sentence": "Der müde Junge schläft.",
+    "literalTranslation": "Усталый мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Der",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Der"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Der"
+      },
+      {
+        "text": "müde",
+        "translation": "усталый",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "müde"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "müde"
+      },
+      {
+        "text": "Junge",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Junge"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Junge"
+      },
+      {
+        "text": "schläft.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "schläft."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "schlafen"
+      }
+    ]
+  },
+  {
+    "id": "offline_de_8",
+    "language": "Deutsch",
+    "sentence": "Der müde Junge schläft hier.",
+    "literalTranslation": "Усталый мальчик спит здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Der",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Der"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Der"
+      },
+      {
+        "text": "müde",
+        "translation": "усталый",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "müde"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "müde"
+      },
+      {
+        "text": "Junge",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Junge"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Junge"
+      },
+      {
+        "text": "schläft",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "schläft"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "schlafen"
+      },
+      {
+        "text": "hier.",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "hier."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "hier"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_1",
+    "language": "Français",
+    "sentence": "Marie lit.",
+    "literalTranslation": "Мари читает.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Marie",
+        "translation": "Мари",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Marie"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Marie"
+      },
+      {
+        "text": "lit.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lire"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_2",
+    "language": "Français",
+    "sentence": "Marie lit un livre.",
+    "literalTranslation": "Мари читает книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Marie",
+        "translation": "Мари",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Marie"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Marie"
+      },
+      {
+        "text": "lit",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lit"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lire"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "livre.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "livre."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "livre"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_3",
+    "language": "Français",
+    "sentence": "Marie lit un nouveau livre.",
+    "literalTranslation": "Мари читает новую книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Marie",
+        "translation": "Мари",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Marie"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Marie"
+      },
+      {
+        "text": "lit",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lit"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lire"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "nouveau",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "nouveau"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "nouveau"
+      },
+      {
+        "text": "livre.",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "livre."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "livre"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_4",
+    "language": "Français",
+    "sentence": "Marie lit un nouveau livre ici.",
+    "literalTranslation": "Мари читает новую книгу здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Marie",
+        "translation": "Мари",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Marie"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Marie"
+      },
+      {
+        "text": "lit",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "lit"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "lire"
+      },
+      {
+        "text": "un",
+        "translation": "неопределённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "un"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "un"
+      },
+      {
+        "text": "nouveau",
+        "translation": "новую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "nouveau"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "nouveau"
+      },
+      {
+        "text": "livre",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "livre"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "livre"
+      },
+      {
+        "text": "ici.",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "ici."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "ici"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_5",
+    "language": "Français",
+    "sentence": "Paul dort.",
+    "literalTranslation": "Поль спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Paul",
+        "translation": "Поль",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Paul"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Paul"
+      },
+      {
+        "text": "dort.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dort."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_6",
+    "language": "Français",
+    "sentence": "Le garçon dort.",
+    "literalTranslation": "Мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Le",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Le"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Le"
+      },
+      {
+        "text": "garçon",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "garçon"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "garçon"
+      },
+      {
+        "text": "dort.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dort."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_7",
+    "language": "Français",
+    "sentence": "Le jeune garçon dort.",
+    "literalTranslation": "Юный мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Le",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Le"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Le"
+      },
+      {
+        "text": "jeune",
+        "translation": "юный",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "jeune"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "jeune"
+      },
+      {
+        "text": "garçon",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "garçon"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "garçon"
+      },
+      {
+        "text": "dort.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dort."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      }
+    ]
+  },
+  {
+    "id": "offline_fr_8",
+    "language": "Français",
+    "sentence": "Le jeune garçon dort ici.",
+    "literalTranslation": "Юный мальчик спит здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Le",
+        "translation": "определённый артикль",
+        "role": "Article",
+        "label": "Article",
+        "parts": [
+          "Le"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "Le"
+      },
+      {
+        "text": "jeune",
+        "translation": "юный",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "jeune"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "jeune"
+      },
+      {
+        "text": "garçon",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "garçon"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "garçon"
+      },
+      {
+        "text": "dort",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dort"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormir"
+      },
+      {
+        "text": "ici.",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "ici."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "ici"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_1",
+    "language": "Latin",
+    "sentence": "Puella legit.",
+    "literalTranslation": "Девочка читает.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puella",
+        "translation": "девочка",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puella"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puella"
+      },
+      {
+        "text": "legit.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "legit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "legere"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_2",
+    "language": "Latin",
+    "sentence": "Puella librum legit.",
+    "literalTranslation": "Девочка читает книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puella",
+        "translation": "девочка",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puella"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puella"
+      },
+      {
+        "text": "librum",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "librum"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "liber"
+      },
+      {
+        "text": "legit.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "legit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "legere"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_3",
+    "language": "Latin",
+    "sentence": "Puella bonum librum legit.",
+    "literalTranslation": "Девочка читает хорошую книгу.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puella",
+        "translation": "девочка",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puella"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puella"
+      },
+      {
+        "text": "bonum",
+        "translation": "хорошую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "bonum"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "bonus"
+      },
+      {
+        "text": "librum",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "librum"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "liber"
+      },
+      {
+        "text": "legit.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "legit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "legere"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_4",
+    "language": "Latin",
+    "sentence": "Puella bonum librum domi legit.",
+    "literalTranslation": "Девочка читает хорошую книгу дома.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puella",
+        "translation": "девочка",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puella"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puella"
+      },
+      {
+        "text": "bonum",
+        "translation": "хорошую",
+        "role": "Attribute_Object",
+        "label": "Attribute_Object",
+        "parts": [
+          "bonum"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "bonus"
+      },
+      {
+        "text": "librum",
+        "translation": "книгу",
+        "role": "Object",
+        "label": "Object",
+        "parts": [
+          "librum"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "liber"
+      },
+      {
+        "text": "domi",
+        "translation": "дома",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "domi"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "domus"
+      },
+      {
+        "text": "legit.",
+        "translation": "читает",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "legit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "legere"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_5",
+    "language": "Latin",
+    "sentence": "Puer dormit.",
+    "literalTranslation": "Мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puer",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puer"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puer"
+      },
+      {
+        "text": "dormit.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dormit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormire"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_6",
+    "language": "Latin",
+    "sentence": "Puer parvus dormit.",
+    "literalTranslation": "Маленький мальчик спит.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puer",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puer"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puer"
+      },
+      {
+        "text": "parvus",
+        "translation": "маленький",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "parvus"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "parvus"
+      },
+      {
+        "text": "dormit.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dormit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormire"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_7",
+    "language": "Latin",
+    "sentence": "Puer parvus hic dormit.",
+    "literalTranslation": "Маленький мальчик спит здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puer",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puer"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puer"
+      },
+      {
+        "text": "parvus",
+        "translation": "маленький",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "parvus"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "parvus"
+      },
+      {
+        "text": "hic",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "hic"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "hic"
+      },
+      {
+        "text": "dormit.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dormit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormire"
+      }
+    ]
+  },
+  {
+    "id": "offline_la_8",
+    "language": "Latin",
+    "sentence": "Puer parvus hic bene dormit.",
+    "literalTranslation": "Маленький мальчик хорошо спит здесь.",
+    "source": "seed",
+    "learningGoal": "Основа предложения и её распространение",
+    "words": [
+      {
+        "text": "Puer",
+        "translation": "мальчик",
+        "role": "Subject",
+        "label": "Subject",
+        "parts": [
+          "Puer"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "puer"
+      },
+      {
+        "text": "parvus",
+        "translation": "маленький",
+        "role": "Attribute_Subject",
+        "label": "Attribute_Subject",
+        "parts": [
+          "parvus"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "parvus"
+      },
+      {
+        "text": "hic",
+        "translation": "здесь",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "hic"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "hic"
+      },
+      {
+        "text": "bene",
+        "translation": "хорошо",
+        "role": "Circumstance",
+        "label": "Circumstance",
+        "parts": [
+          "bene"
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "bene"
+      },
+      {
+        "text": "dormit.",
+        "translation": "спит",
+        "role": "Predicate",
+        "label": "Predicate",
+        "parts": [
+          "dormit."
+        ],
+        "is_in_my_dict": false,
+        "clauseIndex": 0,
+        "dictionary_form": "dormire"
+      }
+    ]
+  }
+]

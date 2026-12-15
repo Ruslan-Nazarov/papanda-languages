@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "papanda",
+    "slug": "papanda-app",
+    "version": "1.5.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAE9D7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.papanda.app"
+    },
+    "android": {
+      "package": "com.papanda.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7CFA8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "da0db182-905f-4679-a231-605434a15cc4"
+      }
+    },
+    "owner": "runazs-team"
+  }
+}

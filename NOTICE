@@ -1,0 +1,24 @@
+Papanda Languages
+Copyright 2026 Ruslan Nazarov
+
+This product includes software developed by Ruslan Nazarov, licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+AUTHORIAL / NON-CODE MATERIALS (NOT LICENSED UNDER APACHE-2.0)
+
+The following files and datasets are original authorial materials and study
+content created by Ruslan Nazarov. They are included in this repository for
+running and studying the application, and are NOT covered by the Apache-2.0
+code license unless separate written permission is granted by the author:
+
+- src/data/kazakh-grammar/forms.json
+- src/data/kazakh-grammar/prompts.json
+- src/data/kazakh-grammar/relations.json
+- src/data/kazakh-grammar/sentences.json
+- src/data/kazakh-grammar/topics.json
+- src/data/words.json (anonymized frequency dictionary)
+- book/ and src/data/book.generated.json (authorial grammar textbook)
+
+THIRD-PARTY NOTICES
+
+- Expo template notices: see LICENSES/MIT-Expo-template.txt.

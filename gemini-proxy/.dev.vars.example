@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local `wrangler dev`. Never commit .dev.vars.
+# Only the key(s) matching DEFAULT_PROVIDER (see wrangler.toml) are required.
+GIGACHAT_AUTH_KEY=your_base64_gigachat_authorization_key
+GEMINI_API_KEY=your_restricted_gemini_key
+CEREBRAS_API_KEY=your_cerebras_key
+GROQ_API_KEY=your_groq_key
