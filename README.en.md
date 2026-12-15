@@ -1,44 +1,86 @@
-# Papanda Languages
+<p align="center"><img src="assets/logo.png" width="180" alt="Papanda Languages"></p>
+<h1 align="center">Papanda Languages</h1>
+<p align="center"><b>Language is not a list of words. It is how words come together to express thought.</b></p>
+<p align="center">An author-developed learning method · Interactive grammar · Real sentences</p>
+<p align="center">
+  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases"><img alt="Android APK" src="https://img.shields.io/badge/Android-APK-F97316?style=for-the-badge&logo=android&logoColor=white"></a>
+  <img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-374151?style=for-the-badge">
+  <img alt="Code license Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-374151?style=for-the-badge">
+</p>
+<p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="https://github.com/Ruslan-Nazarov/papanda-languages/issues">Feedback</a></p>
 
-[Русская версия](README.md)
+---
 
-**Papanda Languages** is a mobile language-learning app (Expo / React Native) supporting seven languages (English, Italian, Spanish, German, French, Kazakh, and Latin), focused on sentence structure analysis, morpheme breakdown, syntactic relations, and spaced repetition.
+## Learn a language through its structure
 
-> **Release 1.5.0** — single public distribution. Neither the repository nor the APK contains embedded API tokens, gateway URLs, or personal study history.
+Papanda Languages is a mobile application by Ruslan Nazarov that develops his dialectical approach to learning foreign languages. Rather than treating vocabulary and grammar as isolated facts, the app starts with a concrete sentence, moves from the predicate to other sentence constituents, and connects word forms with grammatical markers and relationships.
 
-## Key Features
+**English · Italian · Spanish · German · French · Kazakh · Latin**
 
-- **Sentence Trainer** — clause and role breakdown (predicate, subject, object, attributes, circumstances), morpheme segmentation, and syntactic relations.
-- **Words & Wink** — multi-language vocabulary cards and fast recall training with adaptive review intervals.
-- **Kazakh Grammar Engine** — offline morphological analyzer, form synthesis, constructors, relations, and grammar reference.
-- **Reading & Custom Texts** — sentence-by-sentence splitting and study of user-provided texts with saved progress.
-- **Statistics & Backups** — retention index (iMW), study history charts, and local export/import backups.
-- **Offline First** — all local analyzers, 240 built-in sentences, dictionary, and statistics work without internet access.
+Kazakh is the main focus of deeper grammatical development. Feature coverage differs across languages.
 
-## Connecting Cloud AI (Optional)
+## Explore the application
 
-Starting with 1.5.0, the AI Hub gateway URL and app token are **never embedded** in source code or builds:
+| Area | Features |
+| --- | --- |
+| Sentence analysis | Interactive sentence structure, morphemes, syntactic roles and relations |
+| Words | Multilingual vocabulary cards and dictionary |
+| Wink | Rapid recall practice and adaptive review |
+| Reading | Study your own texts sentence by sentence and resume reading |
+| Progress | iMW retention index, study history and local backups |
+| Kazakh grammar | Offline morphological analysis, form synthesis, constructors, relations and grammar reference |
 
-1. Open **Progress → Settings → AI: AI Hub Access** in the app.
-2. Enter your AI Hub gateway URL (`https://.../v1`) and app token.
-3. Tap **Save** (stored in device `SecureStore` / Android Keystore).
-4. Tap **Check** to run a free quota check without invoking any model.
+### From word forms to grammatical knowledge
 
-Without a configured gateway and token, cloud AI features report that AI is unavailable while all offline features continue working normally.
+A sentence is the starting point for investigation. Explanations connect observed forms to grammatical rules, while morphological analysis and synthesis reveal how words change. The author's book on the dialectical approach to learning foreign languages provides the methodological foundation.
 
-## Development & Verification
+## Version 1.5.0
+
+- Seven supported languages and 240 built-in sentences.
+- Local Kazakh grammar engine.
+- Offline dictionary, local exercises and statistics.
+- Optional AI Hub integration using a user-configured gateway URL and token.
+- Public distribution separated from the author's personal study profile.
+
+## Install on Android
+
+Visit [GitHub Releases](https://github.com/Ruslan-Nazarov/papanda-languages/releases) and select the version 1.5.0 APK if available under Assets. Download only from the official project repository and verify the source before installation. Back up your progress before removing a previous installation.
+
+## Optional cloud AI
+
+Local features do not require cloud AI. To connect your own AI Hub:
+
+1. Open **Progress → Settings → AI: AI Hub Access**.
+2. Enter your gateway URL (`https://.../v1`) and app token.
+3. Tap **Save**. Credentials are stored using device SecureStore / Android Keystore.
+4. Tap **Check** to query quota without invoking a model.
+
+The public 1.5.0 configuration is designed not to embed gateway credentials in source or builds. Without configuration, cloud AI features are unavailable and local features remain accessible.
+
+## Development
+
+React Native · Expo SDK 54 · TypeScript · Zustand · SecureStore
 
 ```bash
 npm install
 npx expo start
 ```
 
-Key commands:
-- `npm run check` — verifies the textbook build, TypeScript types (`tsc`), and unit tests.
-- `npx expo export --platform web --output-dir dist-audit` + `npm run check:ui` — exports the web bundle and runs Puppeteer UI checks.
-- `node scripts/check-public-bundle.cjs dist-audit` — scans a bundle for tokens, gateway URLs, or personal dictionary fields.
+| Verification | Command |
+| --- | --- |
+| Book, types and unit tests | `npm run check` |
+| Web export | `npx expo export --platform web --output-dir dist-audit` |
+| UI checks | `npm run check:ui` |
+| Public bundle scan | `node scripts/check-public-bundle.cjs dist-audit` |
 
-## License & Authorial Materials
+Run UI checks after web export. The public bundle scan checks for tokens, gateway URLs and personal dictionary fields; it is not a substitute for a comprehensive security audit.
 
-- Source code is licensed under **Apache-2.0** (see [LICENSE](LICENSE)).
-- Authorial educational datasets and materials (the five Kazakh grammar projection files `src/data/kazakh-grammar/*.json`, the anonymized frequency dictionary `src/data/words.json`, and `book/` / `src/data/book.generated.json`) are **excluded** from the Apache-2.0 code license — see [NOTICE](NOTICE).
+## Related research
+
+[QazCorpus](https://github.com/Ruslan-Nazarov/qazcorpus) is an independent research project exploring the representation of Kazakh linguistic knowledge and corpus data. It is not an official government resource or a replacement for the mobile app.
+
+## License & authorship
+
+© 2026 Ruslan Nazarov.
+
+Source code: [Apache-2.0](LICENSE). The author's textbook, frequency dictionary and five Kazakh grammar projections are **excluded** from the Apache-2.0 code license. See [NOTICE](NOTICE) for the list and conditions.
