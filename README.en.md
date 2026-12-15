@@ -93,6 +93,10 @@ Kazakh is the main focus of deeper grammatical development. Feature coverage dif
 
 A sentence is the starting point for investigation. Explanations connect observed forms to grammatical rules, while morphological analysis and synthesis reveal how words change. The author's book on the dialectical approach to learning foreign languages provides the methodological foundation.
 
+## Project history
+
+[From learning English to a system of linguistic knowledge (in Russian)](docs/HISTORY.ru.md) — the development of the author's method, books, application and Kazakh grammar engine.
+
 ## Version 1.5.0
 
 - Seven supported languages and 240 built-in sentences.
