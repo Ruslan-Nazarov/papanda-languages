@@ -3,11 +3,17 @@
 <p align="center"><b>Язык — не список слов. Язык — это то, как из слов складывается мысль.</b></p>
 <p align="center">Авторский метод изучения языков · Интерактивная грамматика · Живые предложения</p>
 <p align="center">
-  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases"><img alt="Android APK" src="https://img.shields.io/badge/Android-APK-F97316?style=for-the-badge&logo=android&logoColor=white"></a>
-  <img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-374151?style=for-the-badge">
+  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases/download/v1.5.0/papanda-1.5.0.apk"><img alt="Android APK" src="https://img.shields.io/badge/Android-APK-F97316?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases/tag/v1.5.0"><img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-374151?style=for-the-badge"></a>
   <img alt="Code license Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-374151?style=for-the-badge">
 </p>
 <p align="center"><b>Русский</b> · <a href="README.en.md">English</a> · <a href="https://github.com/Ruslan-Nazarov/papanda-languages/issues">Обратная связь</a></p>
+
+<p align="center">
+  <img src="docs/screenshots/01-sentence-trainer.png" width="220" alt="Разбор предложения" />
+  <img src="docs/screenshots/03-kazakh-grammar.png" width="220" alt="Казахский грамматический движок" />
+  <img src="docs/screenshots/04-word-constructor.png" width="220" alt="Конструктор словоформ" />
+</p>
 
 ---
 
@@ -30,6 +36,59 @@ Papanda Languages — мобильное приложение Руслана Н�
 | Прогресс | Индекс закрепления iMW, история занятий, резервные копии |
 | Казахская грамматика | Локальный анализ и синтез форм, конструкторы, грамматические связи и справочник |
 
+## Галерея экранов
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/01-sentence-trainer.png" width="220" alt="Разбор предложения" /><br />
+      <strong>Разбор предложения</strong><br />
+      <sub>Пошаговое раскрытие ролей, морфем и сказуемого</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/02-morpheme-card.png" width="220" alt="Морфемная карточка" /><br />
+      <strong>Морфемная карточка</strong><br />
+      <sub>Разбор основы и окончаний с пошаговым образованием</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/03-kazakh-grammar.png" width="220" alt="Казахский грамматический движок" /><br />
+      <strong>Казахский грамматический движок</strong><br />
+      <sub>Аффиксы, роли и синтаксические связи в предложении</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/04-word-constructor.png" width="220" alt="Конструктор словоформ" /><br />
+      <strong>Конструктор словоформ</strong><br />
+      <sub>Интерактивная смена числа, принадлежности и падежа</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/05-word-cards.png" width="220" alt="Словарные карточки" /><br />
+      <strong>Словарные карточки</strong><br />
+      <sub>Переводы на активные языки и частотность слов</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/06-wink-workout.png" width="220" alt="Wink" /><br />
+      <strong>Wink</strong><br />
+      <sub>Быстрое узнавание слов с адаптивными интервалами</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/07-reading.png" width="220" alt="Чтение" /><br />
+      <strong>Чтение</strong><br />
+      <sub>Офлайн-отрывки и разбор предложений из текста</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/08-statistics.png" width="220" alt="Статистика" /><br />
+      <strong>Статистика</strong><br />
+      <sub>Закреплённые слова, динамика разборов и индекс iMW</sub>
+    </td>
+  </tr>
+</table>
+
 ### От формы — к грамматическому знанию
 
 Предложение становится отправной точкой исследования. Грамматические объяснения помогают связать наблюдаемую форму с правилом, а морфологический анализ и синтез позволяют рассмотреть, как изменяется слово. Авторская книга «Как выучить много иностранных языков? Диалектический подход» служит методологической основой проекта.
@@ -44,7 +103,11 @@ Papanda Languages — мобильное приложение Руслана Н�
 
 ## Установка на Android
 
-Перейдите в [GitHub Releases](https://github.com/Ruslan-Nazarov/papanda-languages/releases) и выберите APK версии 1.5.0, если он доступен в разделе Assets. Скачивайте файл из официального репозитория проекта и проверяйте источник перед установкой. Сохраните резервную копию прогресса перед удалением предыдущей установки.
+Скачайте напрямую **[papanda-1.5.0.apk](https://github.com/Ruslan-Nazarov/papanda-languages/releases/download/v1.5.0/papanda-1.5.0.apk)** (69,8 МБ) или откройте страницу релиза [v1.5.0](https://github.com/Ruslan-Nazarov/papanda-languages/releases/tag/v1.5.0). Скачивайте файл только из официального репозитория проекта и проверяйте контрольную сумму перед установкой:
+
+- **SHA-256**: `7e69e6d67e35b564e39f1bf38530aed858cb1563294e7601acf670b5954ad2de`
+
+Сохраните резервную копию прогресса перед удалением предыдущей установки (при обновлении поверх 1.4.0 прогресс сохраняется).
 
 ## ИИ — по желанию
 

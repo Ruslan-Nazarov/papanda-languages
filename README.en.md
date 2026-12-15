@@ -3,11 +3,17 @@
 <p align="center"><b>Language is not a list of words. It is how words come together to express thought.</b></p>
 <p align="center">An author-developed learning method · Interactive grammar · Real sentences</p>
 <p align="center">
-  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases"><img alt="Android APK" src="https://img.shields.io/badge/Android-APK-F97316?style=for-the-badge&logo=android&logoColor=white"></a>
-  <img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-374151?style=for-the-badge">
+  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases/download/v1.5.0/papanda-1.5.0.apk"><img alt="Android APK" src="https://img.shields.io/badge/Android-APK-F97316?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/Ruslan-Nazarov/papanda-languages/releases/tag/v1.5.0"><img alt="Version 1.5.0" src="https://img.shields.io/badge/version-1.5.0-374151?style=for-the-badge"></a>
   <img alt="Code license Apache 2.0" src="https://img.shields.io/badge/code-Apache%202.0-374151?style=for-the-badge">
 </p>
 <p align="center"><a href="README.md">Русский</a> · <b>English</b> · <a href="https://github.com/Ruslan-Nazarov/papanda-languages/issues">Feedback</a></p>
+
+<p align="center">
+  <img src="docs/screenshots/01-sentence-trainer.png" width="220" alt="Sentence Trainer" />
+  <img src="docs/screenshots/03-kazakh-grammar.png" width="220" alt="Kazakh Grammar Engine" />
+  <img src="docs/screenshots/04-word-constructor.png" width="220" alt="Word Constructor" />
+</p>
 
 ---
 
@@ -30,6 +36,59 @@ Kazakh is the main focus of deeper grammatical development. Feature coverage dif
 | Progress | iMW retention index, study history and local backups |
 | Kazakh grammar | Offline morphological analysis, form synthesis, constructors, relations and grammar reference |
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/01-sentence-trainer.png" width="220" alt="Sentence breakdown" /><br />
+      <strong>Sentence Breakdown</strong><br />
+      <sub>Step-by-step roles, morphemes, and predicate grouping</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/02-morpheme-card.png" width="220" alt="Morpheme card" /><br />
+      <strong>Morpheme Card</strong><br />
+      <sub>Stem and affix breakdown with step-by-step derivation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/03-kazakh-grammar.png" width="220" alt="Kazakh grammar engine" /><br />
+      <strong>Kazakh Grammar Engine</strong><br />
+      <sub>Affixes, syntactic roles, and sentence relations</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/04-word-constructor.png" width="220" alt="Word form constructor" /><br />
+      <strong>Word Form Constructor</strong><br />
+      <sub>Interactive switching of number, possession, and case</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/05-word-cards.png" width="220" alt="Word cards" /><br />
+      <strong>Word Cards</strong><br />
+      <sub>Multi-language translations and word frequency scores</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/06-wink-workout.png" width="220" alt="Wink recall workout" /><br />
+      <strong>Wink</strong><br />
+      <sub>Fast recall training with adaptive review intervals</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/07-reading.png" width="220" alt="Reading" /><br />
+      <strong>Reading</strong><br />
+      <sub>Offline passages and sentence-by-sentence breakdown</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/08-statistics.png" width="220" alt="Statistics" /><br />
+      <strong>Statistics</strong><br />
+      <sub>Learned words, daily analysis chart, and iMW index</sub>
+    </td>
+  </tr>
+</table>
+
 ### From word forms to grammatical knowledge
 
 A sentence is the starting point for investigation. Explanations connect observed forms to grammatical rules, while morphological analysis and synthesis reveal how words change. The author's book on the dialectical approach to learning foreign languages provides the methodological foundation.
@@ -44,7 +103,11 @@ A sentence is the starting point for investigation. Explanations connect observe
 
 ## Install on Android
 
-Visit [GitHub Releases](https://github.com/Ruslan-Nazarov/papanda-languages/releases) and select the version 1.5.0 APK if available under Assets. Download only from the official project repository and verify the source before installation. Back up your progress before removing a previous installation.
+Download **[papanda-1.5.0.apk](https://github.com/Ruslan-Nazarov/papanda-languages/releases/download/v1.5.0/papanda-1.5.0.apk)** (69.8 MB) directly or open the [v1.5.0 release page](https://github.com/Ruslan-Nazarov/papanda-languages/releases/tag/v1.5.0). Download only from the official project repository and verify the checksum before installation:
+
+- **SHA-256**: `7e69e6d67e35b564e39f1bf38530aed858cb1563294e7601acf670b5954ad2de`
+
+Back up your progress before removing a previous installation (upgrading in place over 1.4.0 preserves existing progress).
 
 ## Optional cloud AI
 
